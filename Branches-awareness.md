@@ -1,7 +1,7 @@
 # Overview
 
 This feature will only work when SonarLint connected to SonarQube or SonarCloud server.
-When SonarLint connected to SonarQube or SonarCloud server it downloads issues analyzed on server side.
+When SonarLint connected to server it downloads issues analyzed on server side.
 Branch awareness feature allows to SonarLint consider currently checked out branch and sync with most adequate analyzed branch on server.
 
 Sonarlint shows the name of branch that used as reference for issues synchronization. It's the part of UI in status bar highlighted with red color. 
