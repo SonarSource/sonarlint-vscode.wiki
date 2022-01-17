@@ -6,7 +6,7 @@ Branch awareness feature allows to SonarLint consider currently checked out bran
 
 Sonarlint shows the name of branch that used as reference for issues synchronization. It's the part of UI in status bar highlighted with red color. 
 On the picture below checked out git branch is "current_branch" and analyzed branch on SonarQube server side is "branch_to_analyze".
-![Branches UI example](images/branch_awareness/UI example.png "Branches UI example")
+![Branches UI example](images/branch_awareness/UI_example.png "Branches UI example")
 
 # How SonarLint decide what branch to use for sync.
 
