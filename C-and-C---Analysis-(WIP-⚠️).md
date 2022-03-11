@@ -1,9 +1,10 @@
-# Prerequisite
+<details>
+<summary>Prerequisite</summary>
+<p>
 To analyze C and C++ code, all that is needed is:
 1. [Generate a compilation database](#1)
 2. [Be on one of the supported enviroments](#2)
 
-<details>
 <h2 id="1">
 Generate a Compilation Database
 </h2>
@@ -59,15 +60,22 @@ Supported Environments
 * Microsoft Windows on x86-64
 * Linux on x86-64
 * macOS with version 10.14.3 and later on x86-64
+
+</p>
 </details>
 
-# Activing the Analysis
+<details>
+<summary>Activing the Analysis</summary>
+<p>
 
 The analysis can be activated by simply pointing to a compilation database that describes the project to be analyzed. This can be done through a notification that pops up when a folder that contains a file named `compile_commands.json` is opened, or through the SonarLint embedded action that lists all compilation database files in the folder, or by manually specifying the compilation database full path in the SonarLint settings.
 
 Note that the SonarLint embedded action can be used to switch the active compilation database. 
-
-# Troubleshooting
+</p>
+</details>
+<details>
+<summary>Troubleshooting</summary>
+<p>
 
 In case the analysis is not working or obvious false positives are raised, here are the recommended actions in order:
 
@@ -95,4 +103,5 @@ In case of a false positive or an analysis failure, we need the CFamily reproduc
 
 `sonar.cfamily.reproducer` should point to the source or header file on which you are facing the issue. After setting that option, Trigger the analysis on the culprit file and you should see in the logs that a file name `sonar-cfamily.reproducer` is generated in a temporary directory. Upload that file in your community report or share it privately with us.
 
- 
+</p>
+</details>
