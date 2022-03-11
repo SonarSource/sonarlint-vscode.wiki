@@ -1,9 +1,9 @@
 # Prerequisite
-
 To analyze C and C++ code, all that is needed is:
 1. [Generate a compilation database](#1)
 2. [Be on one of the supported enviroments](#2)
 
+<details>
 <h2 id="1">
 Generate a Compilation Database
 </h2>
@@ -59,6 +59,7 @@ Supported Environments
 * Microsoft Windows on x86-64
 * Linux on x86-64
 * macOS with version 10.14.3 and later on x86-64
+</details>
 
 # Activing the Analysis
 
