@@ -98,7 +98,7 @@ Supported Environments
 </p>
 </details>
 
-# Activing the Analysis
+# Activating the Analysis
 
 The analysis can be activated by simply pointing to a compilation database that describes the project to be analyzed. This can be done through a notification that pops up when a folder that contains a file named `compile_commands.json` is opened, or through the SonarLint embedded action that lists all compilation database files in the folder, or by manually specifying the compilation database full path in the SonarLint settings.
 
