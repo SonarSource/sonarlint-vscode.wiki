@@ -146,9 +146,7 @@ When non of the previous suggestions help to solve the issue, please report the 
 
 In case of a false positive or an analysis failure, we need the CFamily reproducer file to investigate the issue. To generate the reproducer file, add the following analyzer option to the `settings.json`:
 
-> "sonarlint.analyzerProperties": {
->   "sonar.cfamily.reproducer" : "C:\\replace\\by\\path\\to\\file.cpp"
-> }
+` "sonarlint.analyzerProperties": {"sonar.cfamily.reproducer" : "C:\\replace\\by\\path\\to\\file.cpp"}`
 
 `sonar.cfamily.reproducer` should point to the source or header file on which you are facing the issue. After setting that option, Trigger the analysis on the culprit file and you should see in the logs that a file name `sonar-cfamily.reproducer` is generated in a temporary directory. Upload that file in your community report or share it privately with us.
 
