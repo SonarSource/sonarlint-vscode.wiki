@@ -17,6 +17,7 @@ It contains the compile commands used to build a project.
 
 Many build systems support the automatic generation of compilation databases. For example:
 * CMake by simply setting this option `CMAKE_EXPORT_COMPILE_COMMANDS`
+* VS Code [Makefile Tools](https://devblogs.microsoft.com/cppblog/makefile-tools-december-2021-update-problem-matchers-and-compilation-database-generation/) extension
 * Ninja by setting the `compdb` flag
 * Xcode through `xcpretty`
 * Clang using the -MJ option. Note that this will generate a compilation database entry by input. The merge of all entries can be done through something like `sed -e '1s/^/[\'$'\n''/' -e '$s/,$/\'$'\n'']/' *.o.json > compile_commands.json`
@@ -30,7 +31,7 @@ When different choices are available, generating a compilation database through 
 <summary>Generating Compilation Database Using Open Source Wrappers</summary>
 <p>
 
-There are many open-source projects that can help in generating a compilation database. For example,
+There are many open-source projects that can help in generating a compilation database. For example:
 *  [Bear](https://github.com/rizsotto/Bear)
 *  [Bazel compile commands extractor](https://github.com/hedronvision/bazel-compile-commands-extractor)
 
@@ -41,7 +42,7 @@ There are many open-source projects that can help in generating a compilation da
 <summary>Generating Compilation Database Using a Custom Script</summary>
 <p>
 
-In the end, a compilation database is just a file that describes how to compile the project. If none of the previous tools is feasible, in the case of an internal custom build system, the build script generates a compilation database.
+A compilation database is just a JSON file that describes how to compile a project. If none of the previous approaches is feasible, for example in the case of an internal build system, writing a script that generates a compilation database that describes how source files are supposed to be compiled can be the last resort.
 
 </p>
 </details>
@@ -113,7 +114,7 @@ In case the analysis is not working or obvious false positives are raised, here 
 <p>
 
 First, enable SonarLint `Analyzer Logs` and look if there is any error or failures that indicate what went wrong.
-If there is no obvious sign in the Logs, enable `Verbose Logs` and check again.
+If there is no obvious sign in the logs, enable `Verbose Logs` and check again.
 
 </p>
 </details>
@@ -122,9 +123,9 @@ If there is no obvious sign in the Logs, enable `Verbose Logs` and check again.
 <summary>2. Make Sure that the Compilation Database is Credible</summary>
 <p>
 
-* Make sure that the compilation database is up to date: It doesn't contain outdated commands and points to files that no longer exist.
-* Make sure that the compilation database contains the actual compile commands. This can be checked by running the compilation commands inside the `compile_commands.json` and verifying that they succeed.
-* Make sure that the VS Code environment has the environment variables needed to build the files
+* Make sure that the compilation database is up to date: It doesn't contain outdated commands or points to files that no longer exist.
+* Make sure that the compilation database contains the actual compilation commands. This can be done by running the `commands` inside the `compile_commands.json` and verifying that they succeed.
+* Make sure that the VS Code environment has the environment variables required to build the project
 
 </p>
 </details>
@@ -133,7 +134,7 @@ If there is no obvious sign in the Logs, enable `Verbose Logs` and check again.
 <summary>3. Enable the ParsingError Rule</summary>
 <p>
 
-In case of obvious false positives in the raised issues, Enable the `cpp:ParsingError` or `c:ParsingError` and check if they raise issues on the culprit file. This rule indicates that we failed to parse part of the code and might give hints or indicate a configuration problem. Follow the description of the rule when faced with `ParsingError` issues. 
+In case of obvious false positives in the raised issues, Enable the `cpp:ParsingError` or `c:ParsingError` and check if they raise issues on the culprit file. This rule indicates that the analyzer failed to parse part of the code and might give hints or indicate a configuration problem. Follow the description of the rule when faced with `ParsingError` issues. 
 
 </p>
 </details>
@@ -148,7 +149,7 @@ In case of a false positive or an analysis failure, we need the CFamily reproduc
 
 ` "sonarlint.analyzerProperties": {"sonar.cfamily.reproducer" : "C:\\replace\\by\\path\\to\\file.cpp"}`
 
-`sonar.cfamily.reproducer` should point to the source or header file on which you are facing the issue. After setting that option, Trigger the analysis on the culprit file and you should see in the logs that a file name `sonar-cfamily.reproducer` is generated in a temporary directory. Upload that file in your community report or share it privately with us.
+`sonar.cfamily.reproducer` should point to the source or header file on which you are facing the issue. After setting that option, trigger the analysis on the culprit file and you should see in the logs that a file name `sonar-cfamily.reproducer` is generated in a temporary directory. Upload that file in your community report or, if it contains sensitive information, ask us to share it privately.
 
 </p>
 </details>
