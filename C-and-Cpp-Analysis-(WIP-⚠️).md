@@ -1,6 +1,6 @@
 # Prerequisite
 
-To analyze C and C++ code, all that is needed is:
+To analyze C and C++ code, you need to:
 1. [Generate a compilation database](#1)
 2. [Be on one of the supported enviroments](#2)
 
@@ -31,7 +31,7 @@ When different choices are available, generating a compilation database through 
 <summary>Generating Compilation Database Using Open Source Wrappers</summary>
 <p>
 
-There are many open-source projects that can help in generating a compilation database. For example:
+Many open-source projects can help in generating a compilation database. For example:
 *  [Bear](https://github.com/rizsotto/Bear)
 *  [Bazel compile commands extractor](https://github.com/hedronvision/bazel-compile-commands-extractor)
 
@@ -42,7 +42,7 @@ There are many open-source projects that can help in generating a compilation da
 <summary>Generating Compilation Database Using a Custom Script</summary>
 <p>
 
-A compilation database is just a JSON file that describes how to compile a project. If none of the previous approaches is feasible, for example in the case of an internal build system, writing a script that generates a compilation database that describes how source files are supposed to be compiled can be the last resort.
+A compilation database is just a JSON file that describes how to compile a project. If none of the previous approaches is feasible, for example, in the case of an internal build system, writing a script that generates a compilation database that describes how source files are supposed to be compiled can be the last resort.
 
 </p>
 </details>
@@ -143,13 +143,13 @@ In case of obvious false positives in the raised issues, Enable the `cpp:Parsing
 <summary> 4. Generate the CFamily reproducer File and Report the Issue</summary>
 <p>
 
-When non of the previous suggestions help to solve the issue, please report the faced problem on the [Sonar Community](https://community.sonarsource.com/) so we can help.
+When non of the previous suggestions help solve the issue, please report the faced problem on the [Sonar Community](https://community.sonarsource.com/) to help.
 
 In case of a false positive or an analysis failure, we need the CFamily reproducer file to investigate the issue. To generate the reproducer file, add the following analyzer option to the `settings.json`:
 
 ` "sonarlint.analyzerProperties": {"sonar.cfamily.reproducer" : "C:\\replace\\by\\path\\to\\file.cpp"}`
 
-`sonar.cfamily.reproducer` should point to the source or header file on which you are facing the issue. After setting that option, trigger the analysis on the culprit file and you should see in the logs that a file name `sonar-cfamily.reproducer` is generated in a temporary directory. Upload that file in your community report or, if it contains sensitive information, ask us to share it privately.
+`sonar.cfamily.reproducer` should point to the source or header file on which you face the issue. After setting that option, trigger the analysis on the culprit file. You should see in the logs that a file name `sonar-cfamily.reproducer` is generated in a temporary directory. Upload that file in your community report or ask us to share it privately if it contains sensitive information.
 
 </p>
 </details>
