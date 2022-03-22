@@ -101,7 +101,7 @@ Supported Environments
 
 # Activating the Analysis
 
-The analysis can be activated by simply pointing to a compilation database that describes the project to be analyzed. This can be done through a notification that pops up when a folder that contains a file named `compile_commands.json` is opened, or through the SonarLint embedded action that lists all compilation database files in the folder, or by manually specifying the compilation database full path in the SonarLint settings.
+The analysis can be activated by simply pointing to a compilation database that describes the project to be analyzed. This can be done through a notification that pops up when a folder that contains a file named `compile_commands.json` is opened, or through the SonarLint embedded action that lists all compilation database files in the folder, or by manually assigning the `sonarlint.pathToCompileCommands` option in the settings to the full path of the compilation database.
 
 Note that the SonarLint embedded action can be used to switch the active compilation database. 
 
@@ -131,10 +131,11 @@ If there is no obvious sign in the logs, enable `Verbose Logs` and check again.
 </details>
 
 <details>
-<summary>3. Enable the ParsingError Rule</summary>
+<summary>3. Enable the Rule `S2260`</summary>
 <p>
 
-In case of obvious false positives in the raised issues, Enable the `cpp:ParsingError` or `c:ParsingError` and check if they raise issues on the culprit file. This rule indicates that the analyzer failed to parse part of the code and might give hints or indicate a configuration problem. Follow the description of the rule when faced with `ParsingError` issues. 
+In case of obvious false positives in the raised issues, Enable the `cpp:S2260`/`c:S2260` rule and check if it raises issues on the culprit file. 
+This rule indicates that the analyzer failed to parse part of the code and might give hints or indicate a configuration problem. Follow the description of the rule if it raises issues. If not move to the step in troubleshooting.
 
 </p>
 </details>
