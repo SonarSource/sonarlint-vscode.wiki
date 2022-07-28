@@ -6,8 +6,9 @@ Connected mode will also allow to unlock analysis of those languages:
 - [PL/SQL rules](https://rules.sonarsource.com/plsql).
 
 For configuring Connected Mode, follow the instuctions below.
+## Connection Setup
 
-## SonarLint Versions 3.6 and Higher
+### SonarLint Versions 3.6 and Higher
 
 Starting from v3.6 of SonarLint for VSCode, to set up SonarQube/SonarCloud connections, open up a `SONARLINT CONNECTED MODE` view in VSCode.
 
@@ -31,7 +32,7 @@ Click `Save Connection` and verify that the new connection was set up successful
 
 If needed, you can edit/delete existing, or create additional connections. Action buttons will be revealed when hovering over the relevant item is hovered over.
 
-## SonarLint Versions 3.5.4 and Lower
+### SonarLint Versions 3.5.4 and Lower
 
 Configure connection details (user token, SonarQube server URL or SonarCloud organization). For security reasons, the token should not be stored in SCM with workspace settings. That's why we suggest to configure them in VSCode user settings.
 
