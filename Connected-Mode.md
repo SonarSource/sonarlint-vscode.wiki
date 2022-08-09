@@ -92,7 +92,7 @@ Action buttons to edit/delete existing, or create additional connections will be
 
 ### Project Binding v3.6-3.7
 
-Establish your SONARLINT CONNECTED MODE as described [above](#sonarlint-v36-v37).
+Establish your SONARLINT CONNECTED MODE as described [above](Connected-Mode#sonarlint-v36-v37).
 
 Project Bindings can be configured either at workspace level or in every workspace folder by modifying the `settings.json` file. Example:
 
