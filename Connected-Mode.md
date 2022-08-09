@@ -121,7 +121,7 @@ If you plan to use multiple connections to different SonarQube servers and/or So
     }
 
 __________________________________
-### SonarLint v3.5.4 and earlier
+### SonarLint Versions 3.5.4 and Lower
 
 Connection details should be configured in the VSCode user settings (user token, SonarQube server URL or SonarCloud organization). For security reasons, the token should not be stored in SCM with workspace settings (why we suggest to configure in VSCode user settings).
 
