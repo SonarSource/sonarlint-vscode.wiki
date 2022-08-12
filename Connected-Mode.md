@@ -143,7 +143,7 @@ Example for SonarCloud:
 
 Notifications from your project's Quality Gate can be toggled using the `disableNotifications` field in a server connection definition.
 
-### Project Binding v3.5.4 and earlier
+### Project Binding v3.5.4 and Lower
 
 SonarLint v3.5.4 and earlier allows bindings either at the workspace level, or at each workspace folder. Example:
 
