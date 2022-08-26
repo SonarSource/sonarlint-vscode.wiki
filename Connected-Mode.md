@@ -12,7 +12,7 @@ Connected Mode will also allow unlocking of your analysis for these languages:
 When configuring Connected Mode, follow the [Connection Setup instructions](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode#connection-setup) below.
 
 ### Project Binding
-SonarLint keeps server-side data in a local storage. If you change something on the server such as the Quality Profile, SonarLint will automatically attempt to synchronize with configured servers at startup and once every hour, and will do its best to [synchronize with the most appropriate branch from the server](https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness). Additionally, you can trigger an update of the local storage using the "SonarLint: Update all project bindings to SonarQube/SonarCloud" command on the command palette (search for "sonarlint"). 
+SonarLint keeps server-side data in local storage. If you change something on the server such as the Quality Profile, SonarLint will automatically attempt to synchronize with configured servers at startup and once every hour and will do its best to [synchronize with the most appropriate branch from the server](https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness). Additionally, you can trigger an update of the local storage using the "SonarLint: Update all project bindings to SonarQube/SonarCloud" command on the command palette (search for "sonarlint"). 
 
 
 ## Connection Setup
@@ -20,71 +20,70 @@ SonarLint keeps server-side data in a local storage. If you change something on 
 ### SonarLint v3.8 and above
 
 In v3.8 and above of SonarLint for VSCode, to set up SonarQube/SonarCloud connections, open up a
- `SONARLINT CONNECTED MODE` view in VSCode.
+ **SONARLINT CONNECTED MODE** view in VSCode.
 
 <img src='images/connected_mode/connected_mode_treeview.png' alt='Empty Connected Mode View' width='350'/>
 
-Click on the relevant button to choose the SonarQube/SonarCloud connection you use, and complete the fields.
+Select either **Add SonarQube Connection** or **Add SonarCloud Connection**, and complete the fields.
 
 <img src='images/connected_mode/create_view.png' alt='Create Connection View' width='600'/>
 
-For SonarQube connections, provide your SonarQube Server URL and Token. For SonarCloud connections, provide your Organization Key and Token. User Tokens should be generated on the SonarQube/SonarCloud side and pasted in the `User Token` field.
+For SonarQube connections, provide your SonarQube **Server URL** and **User Token**. For SonarCloud connections, provide your **Organization Key** and **User Token**. User Tokens should be generated on the SonarQube/SonarCloud side and pasted in the **User Token** field.
 
 User Token can be generated using these pages:
 * SonarQube - `https://<your-sonarqube-url>/account/security/`
 * SonarCloud - `https://sonarcloud.io/account/security/`
 
-`Connection Name` is a friendly name for your connections. In case of multiple connections, it also acts as a `connectionId`.
+**Connection Name** is a friendly name for your connections. In case of multiple connections, it also acts as a `connectionId`.
 
 In SonarLint for VSCode v3.6 and above, notifications can be enabled or disabled here, or from the UI while creating or editing the connection setting (see next image below). Action buttons in the UI used to edit/delete existing, or create additional connections will be revealed when hovering over each connection.
 
-Click `Save Connection` and verify that the new connection was set up successfully in the Connected Mode view.
+Select **Save Connection** and verify that the new connection was set up successfully in the Connected Mode view.
 
 ### Project Binding v3.8 and above
 
-To configure a project binding, navigate to the `SONARLINT CONNECTED MODE` view in the VSCode Explorer and click the `Add Project` Binding button for the desired connection.
+To configure a project binding, navigate to the **SONARLINT CONNECTED MODE** view in the VSCode Explorer and select **Add Project** for the desired connection.
 
 <img src='images/connected_mode/3.8_addBinding.png' alt='Add Project Binding' width='500'/>
 
 
-If your open workspace contains multiple folders, you will be prompted to select the Folder you would like to bind.
+If your open workspace contains multiple folders, you will be prompted to choose a specific folder.
 
 <img src='images/connected_mode/3.8_selectFolder.png' alt='Select Folder' width='500'/>
 
 
-After selecting the folder, you will be prompted to select the remote SonarQube/SonarCloud project you would like to bind.
+After selecting the folder, choose the remote SonarQube/SonarCloud project you would like to bind.
 
 <img src='images/connected_mode/3.8_selectProject.png' alt='Select Project' width='500'/>
 
 
-Click on the desired project and enjoy Connected Mode!
-You can also edit/delete bindings from the `SONARLINT CONNECTED MODE` view
+Select the desired project and enjoy Connected Mode! You can also edit/delete bindings from the **SONARLINT CONNECTED MODE** view.
 
 <img src='images/connected_mode/3.8_editBinding.png' alt='Edit Binding' width='500'/>
 
-Action buttons in the UI used to edit/delete existing, or create additional connections will be revealed when hovering over each connection.
+Action buttons in the UI used to edit/delete existing or create additional connections, will be revealed when hovering over each connection.
 __________________________________
 ### SonarLint v3.6-v3.7
 
-Starting from v3.6 of SonarLint for VSCode, to set up SonarQube/SonarCloud connections, open up a `SONARLINT CONNECTED MODE` view in VSCode.
+Starting from v3.6 of SonarLint for VSCode, to set up SonarQube/SonarCloud connections, open a **SONARLINT CONNECTED MODE** view in VSCode.
 
 <img src='images/connected_mode/connected_mode_treeview.png' alt='Empty Connected Mode View' width='350'/>
 
-Click on the relevant button to choose the SonarQube/SonarCloud connection you use, and complete the fields.
+Select either **Add SonarQube Connection** or **Add SonarCloud Connection**, and complete the fields.
 
 <img src='images/connected_mode/create_view.png' alt='Create Connection View' width='600'/>
 
-For SonarQube connections, provide your SonarQube Server URL and Token. For SonarCloud connections, provide your Organization Key and Token. A User Token should be generated on the SonarQube/SonarCloud side and pasted in the `User Token` field.
+For SonarQube connections, provide your **SonarQube Server URL** and **User Token**. For SonarCloud connections, provide your **Organization Key** and **User Token**. User Tokens should be generated on the SonarQube/SonarCloud side and pasted into the **User Token field**.
 
 User Tokens can be generated using these pages:
 * SonarQube - `https://<your-sonarqube-url>/account/security/`
 * SonarCloud - `https://sonarcloud.io/account/security/`
 
-`Connection Name` is a friendly name for your connections. In the case of multiple connections, it also acts as a `connectionId`.
+**Connection Name** is a friendly name for your connections. In the case of multiple connections, it also acts as a `connectionId`.
 
-In SonarLint for VSCode v3.6 and above, notifications can be enabled or disabled here (see image above), or from the UI while creating or editing the connection setting (see next image below). Action buttons in the UI used to edit/delete existing, or create additional connections will be revealed when hovering over each connection.
+SonarLint for VSCode v3.6 and above has the option to enable/disable **Receive notifications** when starting a new connection. Notifications can also be enabled/disabled from the UI while editing the connection setting (see next image below). Action buttons used to edit/delete existing, or create additional connections will be revealed in the UI when hovering over each connection.
 
-Click `Save Connection` and verify that the new connection was set up successfully in the Connected Mode view.
+Select **Save Connection** and verify that the new connection was set up successfully in the Connected Mode view.
 
 <img src='images/connected_mode/connection_success.png' alt='Connection Success' width='500'/>
 
@@ -94,7 +93,7 @@ Action buttons to edit/delete existing, or create additional connections will be
 
 Establish your SONARLINT CONNECTED MODE as described [above](Connected-Mode#sonarlint-v36-v37).
 
-Project Bindings can be configured either at workspace level or in every workspace folder by modifying the `settings.json` file. Example:
+Project Bindings can be configured either at the workspace level or in every workspace folder by modifying the `settings.json` file. Example:
 
     {
         "sonarlint.connectedMode.project": {
@@ -123,7 +122,7 @@ If you plan to use multiple connections to different SonarQube servers and/or So
 __________________________________
 ### SonarLint Versions 3.5.4 and Lower
 
-Connection details should be configured in the VSCode user settings (user token, SonarQube server URL or SonarCloud organization). For security reasons, the token should not be stored in SCM with workspace settings (why we suggest to configure in VSCode user settings).
+Connection details should be configured in the VSCode user settings (user token, SonarQube server URL, or SonarCloud organization). For security reasons, the token should not be stored in SCM with workspace settings (why we suggest configuring in VSCode user settings).
 
 Example for SonarQube:
 
