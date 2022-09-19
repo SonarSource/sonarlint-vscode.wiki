@@ -1,4 +1,4 @@
-You can connect SonarLint to SonarQube 7.9+/SonarCloud by binding your VSCode workspace folder to your SonarQube/SonarCloud project(s), and benefit from the same rules and settings that are used to inspect your project on the server. SonarLint in VSCode then hides **Won’t Fix** and **False Positive** issues in any file from a bound folder.
+You can connect SonarLint to SonarQube 7.9+/SonarCloud by binding your VSCode workspace folder to your SonarQube/SonarCloud project(s), and benefit from the same rules and settings that are used to inspect your project on the server. SonarLint in VSCode then hides **Won’t Fix** and **False Positive** issues in any file from a bound folder. In version 3.10 and above, SonarLint for VSCode tries to automatically detect the remote project to bind with your locally opened workspace folder.
 
 While in Connected Mode, SonarLint receives notifications from SonarQube/SonarCloud about your Quality Gate changes and new issues. Notifications can be enabled or disabled from the UI while creating or editing the connection settings. Note, Connected Mode notifications are not available in SonarQube Community Edition 8.6 and earlier.
 
@@ -62,6 +62,10 @@ Select the desired project and enjoy Connected Mode! You can also edit/delete bi
 <img src='images/connected_mode/3.8_editBinding.png' alt='Edit Binding' width='500'/>
 
 Action buttons in the UI used to edit/delete existing or create additional connections, will be revealed when hovering over each connection.
+
+### SonarLint v3.7 and earlier
+
+Please see [Connected Mode Setup for previous versions](https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions#connected-mode-setup-for-previous-versions) to read documentation about activating Connected Mode in earlier releases of SonarLint for VSCode.
 __________________________________
 
 ### Project Binding
