@@ -32,7 +32,7 @@
 
 </details>
 
-<details><summary><h2><a href=“https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis”>C and CPP Analysis</a></h2></summary>
+<details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis">C and CPP Analysis</a></h2></summary>
 
    - ### [Prerequisite](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#prerequisite)
 
