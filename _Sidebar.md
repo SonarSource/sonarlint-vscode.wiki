@@ -20,7 +20,7 @@
 
 </details>
 
-<details><summary><h2><a href=“https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode”>BConnected Mode</a></h2></summary>
+<details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode">Connected Mode</a></h2></summary>
 
    - ### [Connection setup](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode#connection-setup)
 
