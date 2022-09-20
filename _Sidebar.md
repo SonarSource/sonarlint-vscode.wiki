@@ -46,7 +46,7 @@
 
 </details>
 
-<details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions”>Previous versions</a></h2></summary>
+<details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions">Previous versions</a></h2></summary>
 
    - ### [Connected Mode Setup for previous versions](https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions#connected-mode-setup-for-previous-versions)
 
