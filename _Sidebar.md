@@ -1,6 +1,6 @@
 ## [Home](https://github.com/SonarSource/sonarlint-vscode/wiki)
 
-<details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started">Getting started</a></h2></summary>
+<details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started">Getting Started</a></h2></summary>
  
   - ### [Installation](https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started#installation)
 
