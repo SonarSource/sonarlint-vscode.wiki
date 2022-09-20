@@ -1,6 +1,12 @@
 ## [Home](https://github.com/SonarSource/sonarlint-vscode/wiki)
 
-## [Getting Started](https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started)
+<details><summary><h2><a href=“https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started”>Getting Started</a></h2></summary>
+
+- [Installation](https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started#installation)
+
+- [Offline installation](https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started#offline-installation)
+
+</details>
 
 <details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness">Branch awareness</a></h2></summary>
 
@@ -14,8 +20,34 @@
 
 </details>
 
-## [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode)
+<details><summary><h2><a href=“https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode”>Connected Mode</a></h2></summary>
 
-## [C and Cpp Analysis](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis)
+- [Connection setup](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode#connection-setup)
 
-## [Troubleshooting](https://github.com/SonarSource/sonarlint-vscode/wiki/Troubleshooting)
+- [Project Binding v3.8 and above](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode#project-binding-v38-and-above)
+
+- [Connected Mode Setup for previous versions](https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions#connected-mode-setup-for-previous-versions)
+
+- [Project Binding](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode#project-binding)
+
+</details>
+
+<details><summary><h2><a href=“https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis”>C and CPP Analysis</a></h2></summary>
+
+- [Prerequisite](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#prerequisite)
+
+- [Generate a Compilation Database](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#generate-a-compilation-database)
+
+- [Supported Environments](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#supported-environments)
+
+- [Activating the Analysis](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#activating-the-analysis)
+
+- [Troubleshooting](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#troubleshooting)
+
+</details>
+
+<details><summary><h2><a href=“https://github.com/SonarSource/sonarlint-vscode/wiki/Troubleshooting>Troubleshooting</a></h2></summary>
+
+- [How to get SonarLint for VSCode logs?](https://github.com/SonarSource/sonarlint-vscode/wiki/Troubleshooting#how-to-get-sonarlint-for-vscode-logs)
+
+</details>
