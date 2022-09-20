@@ -1,4 +1,4 @@
-**[Home](https://github.com/SonarSource/sonarlint-vscode/wiki)**
+##[Home](https://github.com/SonarSource/sonarlint-vscode/wiki)
 
 [Getting Started](https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started)
 
