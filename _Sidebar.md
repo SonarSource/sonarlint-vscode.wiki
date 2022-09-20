@@ -46,7 +46,7 @@
 
 </details>
 
-<details><summary><h2><a href=“https://github.com/SonarSource/sonarlint-vscode/wiki/Troubleshooting>Troubleshooting</a></h2></summary>
+<details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Troubleshooting">Trroubleshooting</a></h2></summary>
 
    - ### [How to get SonarLint for VSCode logs?](https://github.com/SonarSource/sonarlint-vscode/wiki/Troubleshooting#how-to-get-sonarlint-for-vscode-logs)
 
