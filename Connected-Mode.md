@@ -38,7 +38,7 @@ Select **Save Connection** and verify that the new connection was set up success
 
 ### Project Binding v3.8 and above
 
-In v3.10 and above, SonarLint for VSCode tries to automatically detect a remote SonarQube/SonarCloud project by matching a your open workspace folder. If the local folder contains `sonar-project.properties` or `.sonarcloud.properties` file, SonarLint will try to configure binding with the remote project specified in these configuration files.
+From v3.10, SonarLint for VSCode tries to automatically detect a remote SonarQube/SonarCloud project to bind with the locally opened workspace folder. If the locally opened folder contains a `sonar-project.properties` or a `.sonarcloud.properties` file, SonarLint will try to configure the binding with the remote project defined in that configuration file.
 
 If no remote match is found, you will be prompted to configure binding manually as we describe below.
 
@@ -65,7 +65,7 @@ Action buttons in the UI used to edit/delete existing or create additional conne
 
 ### SonarLint v3.7 and earlier
 
-Please see [Connected Mode Setup for previous versions](https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions#connected-mode-setup-for-previous-versions) to read documentation about activating Connected Mode in earlier releases of SonarLint for VSCode.
+Please see [Connected Mode Setup for previous versions](https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions#connected-mode-setup-for-previous-versions) to read the documentation about activating Connected Mode in earlier releases of SonarLint for VSCode.
 __________________________________
 
 ### Project Binding
