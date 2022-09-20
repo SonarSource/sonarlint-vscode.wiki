@@ -2,7 +2,7 @@
 
 ## [Getting Started](https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started)
 
-<details><summary><h1><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness">Branch awareness</a></h1></summary>
+<details><summary><h2><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness">Branch awareness</a></h2></summary>
 
    [   Overview](https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness#overview)
 
