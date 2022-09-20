@@ -27,6 +27,7 @@
    - [Project Binding](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode#project-binding)
 </details>
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis">C and CPP Analysis</a></summary>
+
    - [Prerequisite](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#prerequisite)
 
    - [Generate a Compilation Database](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#generate-a-compilation-database)
