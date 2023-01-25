@@ -26,6 +26,10 @@
 
    - [Project Binding](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode#project-binding)
 </details>
+<details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/security-hotspots">Security hotspots</a></summary>
+
+   - [Reviewing hotspots](https://github.com/SonarSource/sonarlint-vscode/wiki/security-hotspots#reviewing-hotspots)
+</details>
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis">C and CPP Analysis</a></summary>
 
    - [Prerequisite](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#prerequisite)
