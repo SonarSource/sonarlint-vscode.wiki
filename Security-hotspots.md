@@ -9,14 +9,14 @@ First, open a file while your project is running in Connected Mode with SonarQub
 Clicking on an issue in either category highlights the code in the explorer window. 
 
 ### Newly detected hotspots
-_Newly detected_ security hotspots can be fixed by modifying your code or by submitting your code to trigger a new analysis in SonarQube where you can mark it as **Fixed** or **Safe** on the server.
+_Newly detected_ security hotspots are those found during the analysis and exist only locally. _Newly detected_ hotspots can be fixed by modifying your code or by submitting your code to trigger a new analysis in SonarQube where you can mark it as **Fixed** or **Safe** on the server.
 
 Right-clicking on a _Newly detected_ hotspot reveals 2 options to select:
 - **Clear Highlighting** to remove the highlight over your code in the explorer window.
 - **Show Rule Description** to open the rule in the SonarLint view window.
 
 ### Already known hotspots
-Once the Security hotspot analysis is complete, SonarLint will compare the local results against those found on the SonarQube server.
+Once the security hotspot analysis is complete, SonarLint will compare the local results against those found on the SonarQube server and sort them accordingly. _Already known_ security hotspots are those that exist locally _and_ in SonarQube. 
 
 Right-clicking on an _Already known_ hotspot gives you these 3 options to select:
 - **Clear Highlighting** to remove the highlight over your code in the explorer window.
