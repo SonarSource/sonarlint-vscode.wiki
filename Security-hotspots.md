@@ -16,7 +16,7 @@ Right-clicking on a _Newly detected_ hotspot reveals 2 options to select:
 - **Show Rule Description** to open the rule in the SonarLint view window.
 
 ### Already known hotspots
-Once the security hotspot analysis is complete, SonarLint will compare the local results against those found on the SonarQube server and sort them accordingly. _Already known_ security hotspots are those that exist locally _and_ in SonarQube. _Already known_ hotspots can be fixed by modifying your code or you can mark it as **Fixed** or **Safe** on the server directly from SonarLint.
+Once the security hotspot analysis is complete, SonarLint will compare the local results against those found on the SonarQube server and sort them accordingly. _Already known_ security hotspots are those that exist locally _and_ in SonarQube. _Already known_ hotspots can be fixed by modifying your code in the IDE, or you can mark it as **Fixed** or **Safe** on the server.
 
 Right-clicking on an _Already known_ hotspot gives you these 3 options to select:
 - **Clear Highlighting** to remove the highlight over your code in the explorer window.
