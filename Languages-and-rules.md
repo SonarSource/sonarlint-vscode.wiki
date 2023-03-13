@@ -1,0 +1,91 @@
+Out of the box, SonarLint automatically checks your code against the following rules:
+
+- [JavaScript rules](https://rules.sonarsource.com/javascript)
+- [TypeScript rules](https://rules.sonarsource.com/typescript)
+- [C rules](https://rules.sonarsource.com/c)
+- [C++ rules](https://rules.sonarsource.com/cpp)
+- [CSS rules](https://rules.sonarsource.com/css)
+- [Python rules](https://rules.sonarsource.com/python)
+- [Java rules](https://rules.sonarsource.com/java)
+- [HTML rules](https://rules.sonarsource.com/html)
+- [PHP rules](https://rules.sonarsource.com/php)
+- [Secrets rules](https://rules.sonarsource.com/secrets)
+
+The full list of available rules is visible in the **SonarLint explorer** > **SONARLINT RULES** window where you can activate and deactivate rules to match your conventions. SonarLint will also show a code action on each issue to quickly deactivate the corresponding rule.
+
+## Requirements
+
+The SonarLint language server requires a Java Runtime (JRE) 11+.
+
+On the following platforms, SonarLint comes with its own Java runtime:
+- Windows x86-64
+- Linux x86-64
+- macOS x86-64 (Intel Macs) and arm-64 (Apple Silicon Macs)
+
+On other platforms and if a Java runtime is already installed on your computer, SonarLint should automatically find and use it. Here is how SonarLint will search for an installed JRE (in priority order):
+
+1. the `sonarlint.ls.javaHome` variable in VS Code settings if set. For instance:
+
+    {
+        "sonarlint.ls.javaHome": "C:\\Program Files\\Java\\jre-11.0.11"
+    }
+2. embedded JRE for platform-specific installations
+3. the value of the `JDK_HOME` environment variable if set
+4. the value of the `JAVA_HOME` environment variable if set
+5. on Windows the registry is queried
+6. if a JRE is still not found then:
+   1. the `PATH` is scanned for `javac`
+   2. on macOS, the parent directory of `javac` is checked for a `java_home` binary. If that binary exists then it is executed and the result is used
+   3. the grandparent directory of `javac` is used. This is similar to `$(dirname $(dirname $(readlink $(which javac))))`
+
+SonarLint then uses the first JRE found in these steps to check its version.
+
+If a suitable JRE cannot be found at those places, SonarLint will ask for your permission to download and manage its own version.
+
+## Language specific requirements
+
+### JS/TS analysis
+
+To analyze JavaScript and TypeScript code, SonarLint requires Node.js executable. The minimal supported version is `14.17.0` for standalone analysis or in Connected Mode with SonarCloud. For Connected Mode with SonarQube, it depends on the version of the JS/TS analyzer on your SonarQube server. SonarLint will attempt to automatically locate node, or you can force the location using:
+
+```json
+    {
+        "sonarlint.pathToNodeExecutable": "/home/yourname/.nvm/versions/node/v14.17.0/bin/node"
+    }
+```
+
+Analysis of TypeScript in Connected Mode with SonarQube requires the server to use version 8.1 or above.
+
+### C and C++ analysis
+
+To analyze C and C++ code, SonarLint requires a [compile commands json file](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis):
+
+```json
+    {
+        "sonarlint.pathToCompileCommands": "/home/yourname/repos/proj/compile_commands.json"
+    }
+```
+
+Note: if you are using Microsoft compiler, the environment should be ready to build the code. For example, by launching VS Code from your Visual Studio Command Prompt
+
+More information about supported environments and troubleshooting tips can be found on the [C and CPP analysis](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis) page.
+
+### Java analysis
+
+To enable the support for Java analysis, you need the [Language support for Java](https://marketplace.visualstudio.com/items?itemName=redhat.java) VSCode extension (version 0.56.0 or higher). You also need to be in [standard mode](https://code.visualstudio.com/docs/java/java-project#_lightweight-mode).
+
+### Apex analysis
+
+The support for Apex analysis is only available together with SonarQube Enterprise Edition or SonarCloud when running in [Connected Mode](/Connected-Mode.md). You will also need the [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode) VS Code extension.
+
+### PL/SQL analysis
+
+The support for PL/SQL analysis is only available together with SonarQube Developer Edition or SonarCloud when running in [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode). You also need the [Oracle Developer Tools for VSCode](https://marketplace.visualstudio.com/items?itemName=Oracle.oracledevtools) VS Code extension.
+
+### Security hotspots
+In SonarLint for VS Code 3.14 and above, local detection of [Security Hotspots](https://docs.sonarqube.org/latest/user-guide/security-hotspots/) is enabled if you are using [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode) with SonarQube 9.7 or above.
+
+Please see the [documentation](https://github.com/SonarSource/sonarlint-vscode/wiki/Security-hotspots) for more details. 
+
+### Secrets detection
+Secrets are pieces of user-specific or system-level credentials that should be protected and accessible to legitimate users only. SonarLint detects exposed Secrets in your source code and language agnostic config files. When running in Connected Mode, the SonarQube or SonarCloud Quality Profiles are applied to locally detected Secrets.

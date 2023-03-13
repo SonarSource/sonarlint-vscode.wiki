@@ -6,6 +6,12 @@
 
   - [Offline installation](https://github.com/SonarSource/sonarlint-vscode/wiki/Getting-Started#offline-installation)
 </details>
+<details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Languages-and-rules">Languages and rules</a></summary>
+ 
+  - [Requirements](https://github.com/SonarSource/sonarlint-vscode/wiki/Languages-and-rules#requirements)
+
+  - [Language specific requirements](https://github.com/SonarSource/sonarlint-vscode/wiki/Languages-and-rules#language-specific-requirements)
+</details>
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness">Branch awareness</a></summary>
 
    - [Overview](https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness#overview)
