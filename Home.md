@@ -7,4 +7,4 @@ SonarLint can optionally be bound to SonarQube or SonarCloud to provide addition
 SonarLint is also available for Eclipse, IntelliJ IDEA and other Jet Brains IDEs, Visual Studio (the supported languages vary from IDE to IDE).
 
 ## What is SonarLint video
-[![What is SonarLint video](images/what_is_sonarlint.jpg)](https://www.youtube.com/watch?v=Ks4Slmzb1qY){:target="_blank"}
+<a href='https://www.youtube.com/watch?v=Ks4Slmzb1qY'><img alt='What is SonarLint video' src='images/what_is_sonarlint.jpg' target='_blank'></a>
