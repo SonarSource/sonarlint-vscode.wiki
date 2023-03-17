@@ -8,4 +8,4 @@ SonarLint is also available for IntelliJ IDEA and other Jet Brains IDEs, Visual 
 
 ## What is SonarLint video
 <a href='https://www.youtube.com/watch?v=Ks4Slmzb1qY' target='_blank'><img alt='What is SonarLint video' src='images/what_is_sonarlint.jpg'></a>
-[Watch this 30 second video](https://www.youtube.com/watch?v=Ks4Slmzb1qY) to learn more about SonarLint today! 
+[Watch this 30 second video](https://www.youtube.com/watch?v=Ks4Slmzb1qY) to discover how SonarLint can empower you to create Clean Code. 
