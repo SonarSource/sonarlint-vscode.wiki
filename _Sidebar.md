@@ -49,6 +49,13 @@
    - [Troubleshooting C and CPP](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#troubleshooting)
 
 </details>
+<details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Jupyter-notebooks">Jupyter notebooks</a></summary>
+
+   - [Overview](https://github.com/SonarSource/sonarlint-vscode/wiki/Jupyter-notebooks)
+
+   - [Jupyter notebooks](https://github.com/SonarSource/sonarlint-vscode/wiki/Jupyter-notebooks#magic-commands)
+
+</details>
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions">Previous versions</a></summary>
 
    - [Connected Mode setup for previous versions](https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions#connected-mode-setup-for-previous-versions)

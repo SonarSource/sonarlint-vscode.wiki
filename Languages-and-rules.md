@@ -1,17 +1,18 @@
 Out of the box, SonarLint automatically checks your code against the following rules:
 
-- [JavaScript rules](https://rules.sonarsource.com/javascript)
-- [TypeScript rules](https://rules.sonarsource.com/typescript)
 - [C rules](https://rules.sonarsource.com/c)
 - [C++ rules](https://rules.sonarsource.com/cpp)
 - [CSS rules](https://rules.sonarsource.com/css)
-- [Python rules](https://rules.sonarsource.com/python)
-- [Java rules](https://rules.sonarsource.com/java)
+- [Go rules](https://rules.sonarsource.com/go)
 - [HTML rules](https://rules.sonarsource.com/html)
+- [Java rules](https://rules.sonarsource.com/java)
+- [JavaScript rules](https://rules.sonarsource.com/javascript)
+- [Python and IPython notebook rules](https://rules.sonarsource.com/python)
 - [PHP rules](https://rules.sonarsource.com/php)
 - [Secrets rules](https://rules.sonarsource.com/secrets)
+- [TypeScript rules](https://rules.sonarsource.com/typescript)
 
-The full list of available rules is visible in the **SonarLint explorer** > **SONARLINT RULES** window where you can activate and deactivate rules to match your conventions. SonarLint will also show a code action on each issue to quickly deactivate the corresponding rule.
+The full list of available rules is visible in the **SONARLINT RULES** view of the SonarLint view container, where you can activate and deactivate rules to match your conventions. SonarLint will also show a code action on each issue to quickly deactivate the corresponding rule.
 
 ## Requirements
 
@@ -81,6 +82,9 @@ The support for Apex analysis is only available together with SonarQube Enterpri
 ### PL/SQL analysis
 
 The support for PL/SQL analysis is only available together with SonarQube Developer Edition or SonarCloud when running in [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode). You also need the [Oracle Developer Tools for VSCode](https://marketplace.visualstudio.com/items?itemName=Oracle.oracledevtools) VS Code extension.
+
+### Jupyter notebooks
+SonarLint for VS Code v3.16+ supports analysis of Python code inside Jupyter notebooks. See the [documentation](https://github.com/SonarSource/sonarlint-vscode/wiki/Jupyter-notebooks) page for details.
 
 ### Injection vulnerabilities
 
