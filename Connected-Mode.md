@@ -4,10 +4,11 @@ While in Connected Mode, SonarLint receives notifications from SonarQube/SonarCl
 
 When running in Connected Mode with SonarQube 8.6 and above, and browsing a [security hotspot](https://docs.sonarqube.org/latest/user-guide/security-hotspots/), a button will be available offering to open the hotspot in SonarLint (with SonarLint already running in VSCode). Limitation: this feature relies on local communication between your web browser and SonarLint, and consequently is not available in some remote environments such as GitPod, or GitHub CodeSpaces.
 
-Connected Mode will also allow unlocking of your analysis for these languages:
+Using Connected Mode with SonarQube or SonarCloud will also unlock analysis for these languages:
 
 - [Apex rules](https://rules.sonarsource.com/apex)
 - [PL/SQL rules](https://rules.sonarsource.com/plsql)
+- [Secrets](https://rules.sonarsource.com/secrets)
 
 When configuring Connected Mode, follow the [Connection Setup instructions](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-Mode#connection-setup) below.
 
