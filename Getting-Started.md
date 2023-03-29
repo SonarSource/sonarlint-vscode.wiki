@@ -14,7 +14,7 @@ You can now enjoy SonarLint!
 
 In case you want to install SonarLint offline, you need to first get access to SonarLint's VSIX file.
 
-You can download official versions on the Marketplace, or sometimes an ad-hoc version can be built mainly for debugging purposes when a user reports a bug on the Sonar Community forum.
+You can download official versions on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode), from the "Version History" tab. Sometimes an ad-hoc version can be built mainly for debugging purposes when a user reports a bug on the Sonar Community forum.
 
 To install the extension, use the dedicated command `Extensions: Install from VSIX...` in the palette. Select the VSIX file in the explorer and install it.
 
