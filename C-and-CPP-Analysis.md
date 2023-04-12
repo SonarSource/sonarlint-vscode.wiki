@@ -19,7 +19,13 @@ Many build systems support the automatic generation of compilation databases. Fo
 * CMake by simply setting this option `CMAKE_EXPORT_COMPILE_COMMANDS`
 * VS Code [Makefile Tools](https://devblogs.microsoft.com/cppblog/makefile-tools-december-2021-update-problem-matchers-and-compilation-database-generation/) extension
 * Ninja by setting the `compdb` flag
-* Xcode through `xcpretty`
+* Xcode through Clang's `-gen-cdb-fragment-path` feature:
+  ```
+  # Add the following "OTHER_CFLAGS" option to the xcodebuild command
+  xcodebuild clean build <additional args> OTHER_CFLAGS="\$(inherited) -gen-cdb-fragment-path \$(PROJECT_DIR)/CompilationDatabase"
+  # After the build, aggregate the fragments into "compile_commands.json"
+  cd CompilationDatabase && sed -e '1s/^/[\'$'\n''/' -e '$s/,$/\'$'\n'']/' *.json > ../compile_commands.json && cd ..
+  ```
 * Clang using the -MJ option. Note that this will generate a compilation database entry by input. The merge of all entries can be done through something like `sed -e '1s/^/[\'$'\n''/' -e '$s/,$/\'$'\n'']/' *.o.json > compile_commands.json`
 
 When different choices are available, generating a compilation database through the build system should be preferred.
