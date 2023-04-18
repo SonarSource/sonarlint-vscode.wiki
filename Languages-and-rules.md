@@ -2,14 +2,18 @@ Out of the box, SonarLint automatically checks your code against the following r
 
 - [C rules](https://rules.sonarsource.com/c)
 - [C++ rules](https://rules.sonarsource.com/cpp)
+- [Cloud formation](https://rules.sonarsource.com/cloudformation)
 - [CSS rules](https://rules.sonarsource.com/css)
+- [Docker](https://rules.sonarsource.com/docker)
 - [Go rules](https://rules.sonarsource.com/go)
 - [HTML rules](https://rules.sonarsource.com/html)
 - [Java rules](https://rules.sonarsource.com/java)
 - [JavaScript rules](https://rules.sonarsource.com/javascript)
+- [Kubernetes](https://rules.sonarsource.com/kubernetes)
 - [Python and IPython notebook rules](https://rules.sonarsource.com/python)
 - [PHP rules](https://rules.sonarsource.com/php)
 - [Secrets rules](https://rules.sonarsource.com/secrets)
+- [Terraform](https://rules.sonarsource.com/terraform)
 - [TypeScript rules](https://rules.sonarsource.com/typescript)
 
 The full list of available rules is visible in the **SONARLINT RULES** view of the SonarLint view container, where you can activate and deactivate rules to match your conventions. SonarLint will also show a code action on each issue to quickly deactivate the corresponding rule.
@@ -70,6 +74,16 @@ To analyze C and C++ code, SonarLint requires a [compile commands json file](htt
 Note: if you are using Microsoft compiler, the environment should be ready to build the code. For example, by launching VS Code from your Visual Studio Command Prompt
 
 More information about supported environments and troubleshooting tips can be found on the [C and CPP analysis](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis) page.
+
+### Infrastructure as Code
+
+SonarLint for VS Code 3.17+ supports analysis of Infrastructure as Code (IaC) to help you secure your deployments. See the Sonar Rules pages as linked below for complete details:
+
+- [Cloud formation](https://rules.sonarsource.com/cloudformation)
+- [Docker](https://rules.sonarsource.com/docker)
+- [Kubernetes](https://rules.sonarsource.com/kubernetes)
+- [Terraform](https://rules.sonarsource.com/terraform)
+
 
 ### Java analysis
 
