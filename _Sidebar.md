@@ -36,6 +36,14 @@
 
    - [Reviewing hotspots](https://github.com/SonarSource/sonarlint-vscode/wiki/security-hotspots#reviewing-hotspots)
 </details>
+<details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/taint-vulnerabilities">Taint vulnerabilities</a></summary>
+
+   - [Prerequisites](https://github.com/SonarSource/sonarlint-vscode/wiki/taint-vulnerabilities#prerequisites)
+
+   - [How to display taint vulnerabilities](https://github.com/SonarSource/sonarlint-vscode/wiki/taint-vulnerabilities#how-to-display-taint-vulnerabilities-in-vs-code)
+
+   - [How to fix your taint issues](https://github.com/SonarSource/sonarlint-vscode/wiki/taint-vulnerabilities#how-to-fix-your-taint-issues)
+</details>
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis">C and CPP Analysis</a></summary>
 
    - [Prerequisite](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-CPP-Analysis#prerequisite)

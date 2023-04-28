@@ -61,17 +61,15 @@ To analyze JavaScript and TypeScript code, SonarLint requires Node.js executable
 
 Analysis of TypeScript in Connected Mode with SonarQube requires the server to use version 8.1 or above.
 
-### C and C++ analysis
+### C and C++ analysis specific requirements
 
-To analyze C and C++ code, SonarLint requires a [compile commands json file](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis):
+To analyze C and C++ code, SonarLint requires that you define a path to your compile commands. 
 
-```json
-    {
-        "sonarlint.pathToCompileCommands": "/home/yourname/repos/proj/compile_commands.json"
-    }
-```
+Search for **Path To Compile Commands** in the **VS Code Settings** (or go to **VS Code Settings** > **Extensions** > **SonarLint** > **User** and scroll to the entry); then enter the full path to your active compilation database:
 
-Note: if you are using Microsoft compiler, the environment should be ready to build the code. For example, by launching VS Code from your Visual Studio Command Prompt
+![Path to compiler](images/languages-and-rules/path-to-compile-c-and-cpp.png "Path to compiler")
+
+Note: if you are using *Microsoft Visual C++ compiler*, the environment should be ready to build the code. For example, by launching VS Code from your Visual Studio Command Prompt.
 
 More information about supported environments and troubleshooting tips can be found on the [C and CPP analysis](https://github.com/SonarSource/sonarlint-vscode/wiki/C-and-cpp-analysis) page.
 
