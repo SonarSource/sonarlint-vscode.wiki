@@ -24,3 +24,7 @@ Right-clicking on an _Already known_ hotspot gives you these 3 options to select
 - **Show Rule Description** to open the rule in the SonarLint view window.
 
 <img src='images/security-hotspots/vs-code-review_on_server.png' alt='Review your security hotspot on server' width='600'/>
+
+## Reporting security hotspots In the Whole Folder
+
+Place-holder text before new release.
