@@ -51,7 +51,8 @@ To use VS Code’s file exclusions, go to VS Code Settings > Workspace, search F
 To match any folder/directory plus the file extension with any prefix before it, use the following wildcards:
 - `*` Match zero or more characters (not including the directory delimiter, /).
 - `**` Match zero or more directory segments within the path.
+- `?` Match a single character (not including the directory delimiter, /).
 
-Check the [SonarQube](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/#wildcard-patterns) or [SonarCloud](https://docs.sonarcloud.io/advanced-setup/analysis-scope/#wildcard-patterns) documentation about defining your analysis scope to see examples using wildcard patterns for file exclusion.
+Check the [SonarQube](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/#wildcard-patterns) or [SonarCloud](https://docs.sonarcloud.io/advanced-setup/analysis-scope/#wildcard-patterns) documentation about defining your analysis scope to see examples using wildcard patterns for file exclusion. Note that SonarLint *does not consider test file patterns for exclusion*; you should follow the VS Code guidelines above to define your exclusions for large projects.
 
 
