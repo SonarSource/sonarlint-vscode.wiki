@@ -36,6 +36,10 @@
 
    - [Reviewing hotspots](https://github.com/SonarSource/sonarlint-vscode/wiki/security-hotspots#reviewing-hotspots)
 </details>
+
+   - [Reporting security hotspots In the Whole Folder](https://github.com/SonarSource/sonarlint-vscode/wiki/security-hotspots#reporting-security-hotspots-in-the-whole-folder)
+</details>
+
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/taint-vulnerabilities">Taint vulnerabilities</a></summary>
 
    - [Prerequisites](https://github.com/SonarSource/sonarlint-vscode/wiki/taint-vulnerabilities#prerequisites)
