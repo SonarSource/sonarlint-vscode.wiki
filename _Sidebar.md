@@ -35,7 +35,6 @@
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/security-hotspots">Security hotspots</a></summary>
 
    - [Reviewing hotspots](https://github.com/SonarSource/sonarlint-vscode/wiki/security-hotspots#reviewing-hotspots)
-</details>
 
    - [Reporting security hotspots In the Whole Folder](https://github.com/SonarSource/sonarlint-vscode/wiki/security-hotspots#reporting-security-hotspots-in-the-whole-folder)
 </details>
