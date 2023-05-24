@@ -42,7 +42,7 @@ SonarLint will deploy these file exclusions automatically:
 
 ### Defining file exclusions
 
-To use VS Code’s file exclusions, go to VS Code Settings > Workspace, search File: Exclude and select Add Pattern. The Workspace setting has information about how VS Code uses globbing patterns to manage exclusions in the editor.
+To use VS Code’s file exclusions, go to VS Code **Settings** > **Workspace**, search File: **Exclude** and select **Add Pattern**. The **Workspace** setting has information about how VS Code uses globbing patterns to manage exclusions in the editor.
 
 <img src='images/security-hotspots/vs-code-file-exclusion-patterns.png' alt='Define file exclusions in VS Code' width='600'/>
 

@@ -16,7 +16,7 @@ When configuring Connected Mode, follow the [Connection Setup instructions](http
 
 ### SonarLint v3.8 and above
 
-In v3.8 and above of SonarLint for VSCode, to set up SonarQube/SonarCloud connections, navigate to the **SONARLINT** > **CONNECTED MODE** view container in the VS Code Activity Bar.
+In v3.8 and above of SonarLint for VSCode, to set up SonarQube/SonarCloud connections, navigate to the **SONARLINT** > **CONNECTED MODE** view container in the VS Code **Activity Bar**.
 
 <img src='images/connected_mode/connected_mode_treeview.png' alt='Empty Connected Mode View' width='350'/>
 
