@@ -77,7 +77,7 @@ More information about supported environments and troubleshooting tips can be fo
 
 SonarLint for VS Code 3.17+ supports analysis of Infrastructure as Code (IaC) to help you secure your deployments. See the Sonar Rules pages as linked below for complete details:
 
-- [Cloud formation](https://rules.sonarsource.com/cloudformation)
+- [CloudFormation](https://rules.sonarsource.com/cloudformation)
 - [Docker](https://rules.sonarsource.com/docker)
 - [Kubernetes](https://rules.sonarsource.com/kubernetes)
 - [Terraform](https://rules.sonarsource.com/terraform)
