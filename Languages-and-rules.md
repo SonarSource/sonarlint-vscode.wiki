@@ -113,3 +113,11 @@ Please see the [documentation](https://github.com/SonarSource/sonarlint-vscode/w
 
 ### Secrets detection
 Secrets are pieces of user-specific or system-level credentials that should be protected and accessible to legitimate users only. SonarLint detects exposed Secrets in your source code and language agnostic config files. When running in Connected Mode, the SonarQube or SonarCloud Quality Profiles are applied to locally detected Secrets.
+
+## Sonar Rule Descriptions
+
+Simply right-click an issue in the **PROBLEMS** Panel, and choose **SonarLint: Open description of rule `...`** to open the** SonarLint Rule Description** Webview. Here you will find a brief explanation of the rule, along with a noncompliant and compliant code example.
+
+For some **SonarLint Rule Descriptions**, you are able to visualize a diff view for the noncompliant and compliant code sample which should help you fix your issue.
+
+![Path to compiler](images/languages-and-rules/vscode-sonar-rule-descriptions.png "Path to compiler")

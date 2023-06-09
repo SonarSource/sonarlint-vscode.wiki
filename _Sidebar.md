@@ -11,6 +11,8 @@
   - [Requirements](https://github.com/SonarSource/sonarlint-vscode/wiki/Languages-and-rules#requirements)
 
   - [Language specific requirements](https://github.com/SonarSource/sonarlint-vscode/wiki/Languages-and-rules#language-specific-requirements)
+
+   - [Sonar rule descriptions](https://github.com/SonarSource/sonarlint-vscode/wiki/Languages-and-rules#sonar-rule-descriptions)
 </details>
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Branches-awareness">Branch awareness</a></summary>
 
@@ -70,6 +72,7 @@
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions">Previous versions</a></summary>
 
    - [Connected Mode setup for previous versions](https://github.com/SonarSource/sonarlint-vscode/wiki/Previous-versions#connected-mode-setup-for-previous-versions)
+   
 </details>
 <details><summary><a href="https://github.com/SonarSource/sonarlint-vscode/wiki/Troubleshooting">Troubleshooting</a></summary>
 
