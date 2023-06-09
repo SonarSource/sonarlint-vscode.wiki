@@ -116,7 +116,7 @@ Secrets are pieces of user-specific or system-level credentials that should be p
 
 ## Sonar Rule Descriptions
 
-Simply right-click an issue in the **PROBLEMS** Panel, and choose **SonarLint: Open description of rule `...`** to open the ** SonarLint Rule Description** Webview. Here you will find a brief explanation of the rule, along with a noncompliant and compliant code example.
+Simply right-click an issue in the **PROBLEMS** Panel, and choose **SonarLint: Open description of rule `...`** to open the **SonarLint Rule Description** Webview. Here you will find a brief explanation of the rule, along with a noncompliant and compliant code example.
 
 For some **SonarLint Rule Descriptions**, you are able to visualize a diff view for the noncompliant and compliant code sample which should help you fix your issue.
 
