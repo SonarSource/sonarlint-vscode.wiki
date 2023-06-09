@@ -89,7 +89,7 @@ To enable the support for Java analysis, you need the [Language support for Java
 
 ### Apex analysis
 
-The support for Apex analysis is only available together with SonarQube Enterprise Edition or SonarCloud when running in [Connected Mode](/Connected-Mode.md). You will also need the [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode) VS Code extension.
+The support for Apex analysis is only available together with SonarQube Enterprise Edition or SonarCloud when running in [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode). You will also need the [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode) VS Code extension.
 
 ### PL/SQL analysis
 
