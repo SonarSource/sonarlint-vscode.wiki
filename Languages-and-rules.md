@@ -16,6 +16,12 @@ Out of the box, SonarLint automatically checks your code against the following r
 - [Terraform](https://rules.sonarsource.com/terraform)
 - [TypeScript rules](https://rules.sonarsource.com/typescript)
 
+In addition, SonarLint for VS Code supports the following analysis when running in [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode).
+
+- [Apex rules](https://rules.sonarsource.com/apex) See [below for more details](#apex-analysis).
+- [PL/SQL rules](https://rules.sonarsource.com/plsql) See [below for more details](#plsql-analysis).
+- [Secrets detection](https://rules.sonarsource.com/secrets) See [below for more details](#secrets-detection).
+
 The full list of available rules is visible in the **SONARLINT RULES** view of the SonarLint view container, where you can activate and deactivate rules to match your conventions. SonarLint will also show a code action on each issue to quickly deactivate the corresponding rule.
 
 ## Requirements
@@ -49,17 +55,9 @@ If a suitable JRE cannot be found at those places, SonarLint will ask for your p
 
 ## Language specific requirements
 
-### JS/TS analysis
+### Apex analysis
 
-To analyze JavaScript and TypeScript code, SonarLint requires Node.js executable. The minimal supported version is `14.17.0` for standalone analysis or in Connected Mode with SonarCloud. For Connected Mode with SonarQube, it depends on the version of the JS/TS analyzer on your SonarQube server. SonarLint will attempt to automatically locate node, or you can force the location using:
-
-```json
-    {
-        "sonarlint.pathToNodeExecutable": "/home/yourname/.nvm/versions/node/v14.17.0/bin/node"
-    }
-```
-
-Analysis of TypeScript in Connected Mode with SonarQube requires the server to use version 8.1 or above.
+The support for Apex analysis is only available together with SonarQube Enterprise Edition or SonarCloud when running in [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode). You will also need the [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode) VS Code extension.
 
 ### C and C++ analysis specific requirements
 
@@ -82,21 +80,30 @@ SonarLint for VS Code 3.17+ supports analysis of Infrastructure as Code (IaC) to
 - [Kubernetes](https://rules.sonarsource.com/kubernetes)
 - [Terraform](https://rules.sonarsource.com/terraform)
 
-
 ### Java analysis
 
 To enable the support for Java analysis, you need the [Language support for Java](https://marketplace.visualstudio.com/items?itemName=redhat.java) VSCode extension (version 0.56.0 or higher). You also need to be in [standard mode](https://code.visualstudio.com/docs/java/java-project#_lightweight-mode).
 
-### Apex analysis
+### JS/TS analysis
 
-The support for Apex analysis is only available together with SonarQube Enterprise Edition or SonarCloud when running in [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode). You will also need the [Salesforce Extension Pack](https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode) VS Code extension.
+To analyze JavaScript and TypeScript code, SonarLint requires Node.js executable. The minimal supported version is `14.17.0` for standalone analysis or in Connected Mode with SonarCloud. For Connected Mode with SonarQube, it depends on the version of the JS/TS analyzer on your SonarQube server. SonarLint will attempt to automatically locate node, or you can force the location using:
+
+```json
+    {
+        "sonarlint.pathToNodeExecutable": "/home/yourname/.nvm/versions/node/v14.17.0/bin/node"
+    }
+```
+
+Analysis of TypeScript in Connected Mode with SonarQube requires the server to use version 8.1 or above.
+
+### Jupyter notebooks
+SonarLint for VS Code v3.16+ supports analysis of Python code inside Jupyter notebooks. See the [documentation](https://github.com/SonarSource/sonarlint-vscode/wiki/Jupyter-notebooks) page for details.
 
 ### PL/SQL analysis
 
 The support for PL/SQL analysis is only available together with SonarQube Developer Edition or SonarCloud when running in [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode). You also need the [Oracle Developer Tools for VSCode](https://marketplace.visualstudio.com/items?itemName=Oracle.oracledevtools) VS Code extension.
 
-### Jupyter notebooks
-SonarLint for VS Code v3.16+ supports analysis of Python code inside Jupyter notebooks. See the [documentation](https://github.com/SonarSource/sonarlint-vscode/wiki/Jupyter-notebooks) page for details.
+## Additional requirements
 
 ### Injection vulnerabilities
 
