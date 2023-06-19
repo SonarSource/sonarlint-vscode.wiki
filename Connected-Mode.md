@@ -7,6 +7,7 @@ When running in Connected Mode with SonarQube 8.9 and above, and browsing a [sec
 Using Connected Mode with SonarQube or SonarCloud will also unlock analysis for these languages:
 
 - [Apex rules](https://rules.sonarsource.com/apex)
+- [COBOL rules](https://rules.sonarsource.com/cobol). See also the [COBOL language specific requirements](https://github.com/SonarSource/sonarlint-vscode/wiki/Languages-and-rules#cobol-analysis) for more information about this Beta feature.
 - [PL/SQL rules](https://rules.sonarsource.com/plsql)
 - [Secrets](https://rules.sonarsource.com/secrets)
 
