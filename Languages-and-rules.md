@@ -19,7 +19,7 @@ Out of the box, SonarLint automatically checks your code against the following r
 In addition, SonarLint for VS Code supports the following analysis when running in [Connected Mode](https://github.com/SonarSource/sonarlint-vscode/wiki/Connected-mode).
 
 - [Apex rules](https://rules.sonarsource.com/apex) See [below for more details](#apex-analysis).
-- [COBOL rules](https://rules.sonarsource.com/cobol). See also the [COBOL Analysis specific requirements](#cobol-analysis) below for more information about this Beta feature.
+- [COBOL rules](https://rules.sonarsource.com/cobol). See also the [COBOL Analysis specific requirements](#cobol-analysis) below for more information about this feature.
 - [PL/SQL rules](https://rules.sonarsource.com/plsql) See [below for more details](#plsql-analysis).
 - [Secrets detection](https://rules.sonarsource.com/secrets) See [below for more details](#secrets-detection).
 
@@ -74,7 +74,7 @@ More information about supported environments and troubleshooting tips can be fo
 
 ### COBOL analysis
 
-COBOL analysis is a Beta feature available in SonarLint for VS Code v3.19+ only when running in Connected Mode with SonarQube Enterprise edition+ or SonarCloud. In addition, the VS Code Language Mode must be set to COBOL independent of your file type. If your extension doesn’t set the language automatically, please see the [VS Code documentation](https://code.visualstudio.com/docs/languages/overview#_change-the-language-for-the-selected-file) to learn how to manually change the language for the selected file.
+COBOL analysis is a feature available in SonarLint for VS Code v3.19+ only when running in Connected Mode with SonarQube Enterprise edition+ or SonarCloud. In addition, the VS Code Language Mode must be set to COBOL independent of your file type. If your extension doesn’t set the language automatically, please see the [VS Code documentation](https://code.visualstudio.com/docs/languages/overview#_change-the-language-for-the-selected-file) to learn how to manually change the language for the selected file.
 
 By default, SonarLint takes the analysis configuration from the SonarQube or SonarCloud server therefore it is required that your project has _already been analyzed by SonarQube or SonarCloud_. The following COBOL analyzer properties are synced by default unless previously overridden locally. Note that all properties found on the server will be synced locally, not just this selection:
 

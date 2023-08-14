@@ -10,6 +10,21 @@ Next, select **Install**. SonarLint should start right away after the installati
 
 You can now enjoy SonarLint!
 
+## First tase of SonarLint
+
+Now that you have SonarLint installed, open or create a new project containing source files in a programming language SonarLint can analyze out of the box. See the [Languages and Rules](https://github.com/SonarSource/sonarlint-vscode/wiki/Languages-and-rules) page for languages that work with your IDE.
+
+SonarLint for VS Code 3.20+ introduces a **walkthrough** to help you make the best out of it SonarLint. The walkthrough covers the basic features to help you:
+
+- see issues in your code.
+- learn more about those issues and fix them.
+- synchronize the analysis configuration with other contributors.
+- diagnose problems and share feedback with the SonarLint team.
+
+The walkthrough will be automatically displayed when you install SonarLint for the first time, and you can manually open it anytime from the command palette: search **Welcome Open Walkthrough…**, then select **Welcome to SonarLint!** to have a look!
+
+![Welcome to SonarLint!](images/getting_started/vs-code-welcome-to-sonarlint.png "IWelcome to SonarLint!")
+
 ## Offline installation
 
 In case you want to install SonarLint offline, you need to first get access to SonarLint's VSIX file.
